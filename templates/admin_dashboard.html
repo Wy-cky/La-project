@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div style="padding: 30px;">
+    <h1>👨‍💼 Admin Dashboard</h1>
+    <p>Welcome, {{ user.username }} (Administrator)</p>
+    
+    <div style="margin-top: 30px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;">
+        
+        <div style="background: #1e2937; padding: 20px; border-radius: 12px;">
+            <h3>Quick Actions</h3>
+            <ul>
+                <li><a href="/admin/units/classunit/">Manage Class Units</a></li>
+                <li><a href="/admin/labs/lab/">Manage Labs</a></li>
+                <li><a href="/admin/core/user/">Manage Users</a></li>
+            </ul>
+        </div>
+
+        <div style="background: #1e2937; padding: 20px; border-radius: 12px;">
+            <h3>System Overview</h3>
+            <p><strong>Total Class Units:</strong> Coming soon</p>
+            <p><strong>Total Students:</strong> Coming soon</p>
+        </div>
+
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,94 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<style>
+    .card {
+        background: rgba(15, 23, 42, 0.6);
+        padding: 40px;
+        border-radius: 16px;
+        backdrop-filter: blur(25px);
+        box-shadow: 0 10px 40px rgba(0,0,0,0.4);
+        max-width: 850px;
+        border: 1px solid rgba(255,255,255,0.06);
+    }
+
+    h2 {
+        margin-top: 0;
+        font-size: 26px;
+        color: #f1f5f9;
+    }
+
+    p {
+        color: #94a3b8;
+        margin-top: 10px;
+    }
+
+    .grid {
+        margin-top: 25px;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 15px;
+    }
+
+    .mini-card {
+        background: rgba(255,255,255,0.04);
+        border: 1px solid rgba(255,255,255,0.08);
+        padding: 18px;
+        border-radius: 14px;
+        transition: 0.3s;
+    }
+
+    .mini-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    }
+
+    .btn {
+        display: inline-block;
+        margin-top: 12px;
+        padding: 10px 16px;
+        background: linear-gradient(135deg, #3b82f6, #1e40af);
+        border-radius: 10px;
+        color: white;
+        text-decoration: none;
+        font-size: 14px;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 20px rgba(59,130,246,0.3);
+    }
+</style>
+
+<div class="card">
+
+    <h2>Lecturer Dashboard</h2>
+    <p>Welcome Lecturer! Manage student submissions and grading from here.</p>
+
+    <div class="grid">
+
+        <div class="mini-card">
+            <h3>📥 New Submissions</h3>
+            <p>View incoming student lab submissions.</p>
+            <a href="#" class="btn">Open</a>
+        </div>
+
+        <div class="mini-card">
+            <h3>📝 Pending Grades</h3>
+            <p>Submissions waiting for grading.</p>
+            <a href="#" class="btn">Review</a>
+        </div>
+
+        <div class="mini-card">
+            <h3>📊 Performance</h3>
+            <p>Track student performance analytics.</p>
+            <a href="#" class="btn">View</a>
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

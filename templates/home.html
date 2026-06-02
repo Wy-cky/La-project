@@ -1,0 +1,76 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<style>
+    .container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 80vh;
+        padding: 20px;
+    }
+
+    .card {
+        background: rgba(15, 23, 42, 0.6);
+        border: 1px solid rgba(255,255,255,0.08);
+        padding: 45px;
+        border-radius: 18px;
+        backdrop-filter: blur(25px);
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+        text-align: center;
+        max-width: 450px;
+        width: 100%;
+        transition: 0.3s ease;
+    }
+
+    .card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 15px 50px rgba(0,0,0,0.6);
+    }
+
+    h1 {
+        margin-bottom: 15px;
+        font-size: 30px;
+        font-weight: 600;
+        color: #f1f5f9;
+    }
+
+    p {
+        margin-bottom: 25px;
+        color: #94a3b8;
+        font-size: 15px;
+        line-height: 1.5;
+    }
+
+    .btn {
+        display: inline-block;
+        padding: 12px 26px;
+        border-radius: 10px;
+        background: linear-gradient(135deg, #3b82f6, #1e40af);
+        color: white;
+        text-decoration: none;
+        font-weight: 500;
+        letter-spacing: 0.3px;
+        transition: 0.3s ease;
+    }
+
+    .btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 25px rgba(59,130,246,0.35);
+    }
+</style>
+
+<div class="container">
+    <div class="card">
+        <h1>Welcome to Lab Submission System</h1>
+        <p>
+            Submit, track, and manage your lab work with a modern,
+            secure and efficient system built for students and lecturers.
+        </p>
+
+        <a href="{% url 'login' %}" class="btn">Login to your account</a>
+    </div>
+</div>
+
+{% endblock %}

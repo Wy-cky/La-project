@@ -1,0 +1,14 @@
+{% extends "admin/base_site.html" %}
+
+{% block content %}
+<h2>Bulk Upload Students for {{ unit.code }} - {{ unit.name }}</h2>
+
+<form method="post" enctype="multipart/form-data">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <br>
+    <input type="submit" value="Upload & Auto Create Accounts + Groups" style="padding: 10px 20px; background: #7f1d1d; color: white; border: none; border-radius: 6px;">
+</form>
+
+<p><strong>Note:</strong> Excel should have columns: REGISTRATION NUMBER, SURNAME, OTHER NAMES</p>
+{% endblock %}
